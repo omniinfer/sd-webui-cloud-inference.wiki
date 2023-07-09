@@ -23,7 +23,7 @@ We can choice "Google Login" or "Github Login"
 <img width="1234" alt="image" src="https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/4fe56d2d-54cd-41d0-8c5c-93647302e961">
 
 
-## 3. Enable Cloud Inference feature
+# 3. Enable Cloud Inference feature
 
 Let us back to `Cloud Inference` tab of stable-diffusion-webui 
 
