@@ -1,11 +1,29 @@
-Welcome to the sd-webui-cloud-inference wiki!
 
 
-## How to install sd-webui-cloud-inference
+## 1. install sd-webui-cloud-inference
 
 <img width="1512" alt="image" src="https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/2bc8c7b2-4ea6-447a-a82f-89ffb45eb45e">
 <img width="1512" alt="image" src="https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/f0c43b34-6feb-4d84-ba4e-1afa97abf31e">
 
-## How to obtain key from www.omniinfer.io
+## 2. obtain key from [omniinfer.io](https://www.omniinfer.io/user/login?utm_source=github_wiki)
 
-## How to enable Cloud Inference feature
+Open [omniinfer.io](https://www.omniinfer.io/user/login?utm_source=github_wiki) in browser 
+
+We can choice "Google Login" or "Github Login"
+<img width="1512" alt="image" src="https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/5dd02f42-f824-402e-99d7-8fd0ecc8776f">
+
+<img width="1512" alt="image" src="https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/05db40e4-ba65-4a9d-baed-bcbb17c6f605">
+
+<img width="1512" alt="image" src="https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/74973595-c022-4fd3-aabd-44199b47a1f7">
+
+<img width="1234" alt="image" src="https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/4fe56d2d-54cd-41d0-8c5c-93647302e961">
+
+
+## 3. Enable Cloud Inference feature
+
+Let us back to `Cloud Inference` tab of stable-diffusion-webui 
+
+<img width="1508" alt="image" src="https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/3b91e85c-cafc-4eb2-86b4-b350c0f073cd">
+
+## 4. Test Txt2Img
+
