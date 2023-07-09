@@ -40,3 +40,6 @@ Let us back to `Txt2Img` tab of stable-diffusion-webui
 
 <img width="1714" alt="image" src="https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/ddfc0578-fac6-48a6-a765-a12fb06ecfe4">
 
+## 6. Advanced - Lora with X/Y/Z
+
+<img width="1714" alt="image" src="https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/c0c72f3e-b915-4579-b0f9-b3a6d1c3ba73">
