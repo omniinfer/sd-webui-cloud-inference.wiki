@@ -2,14 +2,12 @@ Discuss in discord
 <br>
 [![](https://dcbadge.vercel.app/api/server/kJCEK9zf)](https://discord.gg/kJCEK9zf)
 
-
-
 # 1. Install sd-webui-cloud-inference
 
 <img width="1512" alt="image" src="https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/2bc8c7b2-4ea6-447a-a82f-89ffb45eb45e">
 <img width="1512" alt="image" src="https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/f0c43b34-6feb-4d84-ba4e-1afa97abf31e">
 
-# 2. Obtain key from [omniinfer.io](https://www.omniinfer.io/user/login?utm_source=github_wiki)
+# 2. Get your [omniinfer.io](https://www.omniinfer.io/user/login?utm_source=github_wiki) Key
 
 Open [omniinfer.io](https://www.omniinfer.io/user/login?utm_source=github_wiki) in browser 
 
@@ -36,6 +34,12 @@ Let us back to `Txt2Img` tab of stable-diffusion-webui
 
 <img width="1512" alt="image" src="https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/a947bcc5-93e2-436b-beb8-b72f79523c29">
 
+From now on, you can give it a try and enjoy your creative journey.
+
+Furthermore, you are welcome to freely discuss your user experience, share suggestions, and provide feedback on our Discord channel.
+<br>​[![](https://dcbadge.vercel.app/api/server/kJCEK9zf)](https://discord.gg/kJCEK9zf)
+
+
 # 5. Advanced - Lora
 
 <img width="1714" alt="image" src="https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/ddfc0578-fac6-48a6-a765-a12fb06ecfe4">
@@ -43,3 +47,6 @@ Let us back to `Txt2Img` tab of stable-diffusion-webui
 # 6. Advanced - Lora with X/Y/Z
 
 <img width="1714" alt="image" src="https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/c0c72f3e-b915-4579-b0f9-b3a6d1c3ba73">
+
+
+
