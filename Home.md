@@ -26,4 +26,5 @@ Let us back to `Cloud Inference` tab of stable-diffusion-webui
 <img width="1508" alt="image" src="https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/3b91e85c-cafc-4eb2-86b4-b350c0f073cd">
 
 ## 4. Test Txt2Img
+<img width="1512" alt="image" src="https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/a947bcc5-93e2-436b-beb8-b72f79523c29">
 
