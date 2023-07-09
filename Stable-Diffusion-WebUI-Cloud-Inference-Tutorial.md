@@ -1,3 +1,9 @@
+Discuss in discord
+<br>
+[![](https://dcbadge.vercel.app/api/server/HBEGyDkJ)](https://discord.gg/HBEGyDkJ)
+
+
+
 ## 1. Install sd-webui-cloud-inference
 
 <img width="1512" alt="image" src="https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/2bc8c7b2-4ea6-447a-a82f-89ffb45eb45e">
