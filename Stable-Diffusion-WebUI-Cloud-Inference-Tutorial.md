@@ -1,6 +1,6 @@
 Discuss in discord
 <br>
-[![](https://dcbadge.vercel.app/api/server/HBEGyDkJ)](https://discord.gg/HBEGyDkJ)
+[![](https://dcbadge.vercel.app/api/server/kJCEK9zf)](https://discord.gg/kJCEK9zf)
 
 
 
