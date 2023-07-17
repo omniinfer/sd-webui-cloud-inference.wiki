@@ -1,6 +1,6 @@
 Discuss in discord
 <br>
-[![](https://dcbadge.vercel.app/api/server/kJCEK9zf)](https://discord.gg/kJCEK9zf)
+[![](https://dcbadge.vercel.app/api/server/nzqq8UScpx)](https://discord.gg/nzqq8UScpx)
 
 # 1. Install sd-webui-cloud-inference
 
