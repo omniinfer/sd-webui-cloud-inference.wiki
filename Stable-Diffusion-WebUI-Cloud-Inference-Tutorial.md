@@ -58,3 +58,10 @@ Furthermore, you are welcome to freely discuss your user experience, share sugge
 
 ![image](https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/86abe84f-c34d-4e8d-8edc-920b6aaae050)
 
+or you can use the VAE feature with X/Y/Z
+
+![Screenshot 2023-07-25 at 22 35 30-mh](https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/3dcb44df-c5a7-4fae-805d-5f69a1f2fb6e)
+
+
+# 9. Advanced - ControlNet
+![image-mh (2)](https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/cd7ed643-831c-4999-94a1-9f9668e080cc)![Screenshot 2023-07-25 at 22 23 01-mh](https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/db74e466-5e7f-421f-b33c-09802f5ee2c5)
