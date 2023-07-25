@@ -49,4 +49,12 @@ Furthermore, you are welcome to freely discuss your user experience, share sugge
 <img width="1714" alt="image" src="https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/c0c72f3e-b915-4579-b0f9-b3a6d1c3ba73">
 
 
+# 7. Advanced - Img2img Inpainting
+![image-mh](https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/6681b6d8-9d3e-45c0-bfe3-57fad26cc5e6)
+![Screenshot 2023-07-25 at 21 08 28-mh](https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/286e45dc-ca3e-419a-98da-15d298f32e07)
+![image-mh (1)](https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/d87da2d8-0a08-404c-8b1b-a34b1abf6401)
+
+# 8. Advanced - VAE
+
+![image](https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/86abe84f-c34d-4e8d-8edc-920b6aaae050)
 
