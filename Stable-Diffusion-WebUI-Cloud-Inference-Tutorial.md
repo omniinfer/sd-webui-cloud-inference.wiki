@@ -2,6 +2,16 @@ Discuss in discord
 <br>
 [![](https://dcbadge.vercel.app/api/server/nzqq8UScpx)](https://discord.gg/nzqq8UScpx)
 
+- [1. Install sd-webui-cloud-inference](#1-install-sd-webui-cloud-inference)
+- [2. Get your Key](#2-get-your--omniinferio--https---wwwomniinferio-user-login-utm-source-github-wiki--key)
+- [3. Enable Cloud Inference feature](#3-enable-cloud-inference-feature)
+- [4. Test Txt2Img](#4-test-txt2img)
+- [5. Advanced - Lora](#5-advanced---lora)
+- [7. Advanced - Img2img Inpainting](#7-advanced---img2img-inpainting)
+- [8. Advanced - VAE](#8-advanced---vae)
+- [9. Advanced - ControlNet](#9-advanced---controlnet)
+- [10. Advanced - Upscale and Hires.Fix](#10-advanced---upscale-and-hiresfix)
+
 # 1. Install sd-webui-cloud-inference
 
 ![image-mh (4)](https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/d187c9b2-ab64-40bf-8327-443db6a322c6)
@@ -58,3 +68,10 @@ or you can use the VAE feature with X/Y/Z
 
 # 9. Advanced - ControlNet
 ![image-mh (2)](https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/cd7ed643-831c-4999-94a1-9f9668e080cc)![Screenshot 2023-07-25 at 22 23 01-mh](https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/db74e466-5e7f-421f-b33c-09802f5ee2c5)
+
+# 10. Advanced - Upscale and Hires.Fix
+![Screenshot 2023-08-09 at 20 13 58-mh](https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/15ac40f5-ad4b-4cc7-9927-4cc82a90f853)
+
+![Screenshot 2023-08-09 at 20 16 18-mh](https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/1e606dd5-51aa-4eea-baba-f78849104591)
+
+
