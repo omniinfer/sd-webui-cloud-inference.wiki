@@ -74,4 +74,21 @@ or you can use the VAE feature with X/Y/Z
 
 ![Screenshot 2023-08-09 at 20 16 18-mh](https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/1e606dd5-51aa-4eea-baba-f78849104591)
 
+# 10. Advanced - Model Browser
 
+![Screenshot 2023-08-27 at 17 03 48-mh](https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/ad586862-ac5f-4689-a166-d1d7d654a9f1)
+
+
+# 11. Advanced - Tiny Model
+
+The AUTOMATIC1111 webui loads the model on startup. However, on low-memory computers like the MacBook Air, the performance is suboptimal. To address this, we have developed a stripped-down minimal-size model. You can utilize the following commands to enable it.
+
+its will reduce memory from 4.8G -> 739MB 
+
+1. Download tiny model and config to model config.
+```
+wget -O ./models/Stable-diffusion/tiny.yaml https://github.com/omniinfer/sd-webui-cloud-inference/releases/download/tiny-model/tiny.yaml
+wget -O ./models/Stable-diffusion/tiny.safetensors https://github.com/omniinfer/sd-webui-cloud-inference/releases/download/tiny-model/tiny.safetensors
+```
+2. start webui with tiny model
+`--ckpt=/stable-diffusion-webui/models/Stable-diffusion/tiny.safetensors`
