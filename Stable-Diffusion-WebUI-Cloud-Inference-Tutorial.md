@@ -92,3 +92,8 @@ wget -O ./models/Stable-diffusion/tiny.safetensors https://github.com/omniinfer/
 ```
 2. start webui with tiny model
 `--ckpt=/stable-diffusion-webui/models/Stable-diffusion/tiny.safetensors`
+
+# 12. Advanced - SDXL Refiner
+
+![Screenshot 2023-09-04 at 13 45 24-mh](https://github.com/omniinfer/sd-webui-cloud-inference/assets/16937838/f8537240-c2a0-4ed3-84c0-70dd23764add)
+
